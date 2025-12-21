@@ -9,7 +9,7 @@ Retrieved 2025-11-30, License - CC BY-SA 4.0
 
 📚 I'm a CS student @ University of Waterloo
 
-🌱 I’m interested in system design, human-computer interaction, AI/ML and all things tech
+🌱 I'm interested in IaC, cloud computing, distributed systems, and pretty much all things tech
 
 🔭 I’m currently working on contributing to open source and collaborating with other developers!!
 
