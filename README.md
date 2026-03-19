@@ -9,14 +9,11 @@ Retrieved 2025-11-30, License - CC BY-SA 4.0
 
 📚 I'm a CS student @ University of Waterloo
 
-🌱 I'm interested in IaC, cloud computing, distributed systems, and pretty much all things tech
+🌱 I'm interested in distributed systems, cloud infrastructure, and pretty much all things tech
 
-🔭 I’m currently working on contributing to open source and collaborating with other developers!!
+🔭 I’m currently interning @ Graycore and contributing to open source!!
 
 ☁️ Feel free to reach out if you're interested in connecting :))
-
-
-![https://hackatime.com/api/users/sunray4/stats.svg](https://github-readme-stats.hackclub.dev/api/wakatime?username=1664&api_domain=hackatime.hackclub.com&&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8&theme=tokyonight)
 
 <!--
 **sunray4/sunray4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
