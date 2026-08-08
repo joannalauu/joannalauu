@@ -11,8 +11,6 @@ Retrieved 2025-11-30, License - CC BY-SA 4.0
 
 🌱 I'm interested in distributed systems, cloud infrastructure, and pretty much all things tech
 
-🔭 I’m currently interning @ Graycore and contributing to open source!!
-
 ☁️ Feel free to reach out if you're interested in connecting :))
 
 <!--
