@@ -9,7 +9,7 @@ Retrieved 2025-11-30, License - CC BY-SA 4.0
 
 📚 I'm a CS student @ University of Waterloo
 
-🌱 I'm interested in distributed systems, cloud infrastructure, and pretty much all things tech
+🌱 I'm interested in agentic AI, distributed systems, and pretty much all things tech
 
 ☁️ Feel free to reach out if you're interested in connecting :))
 
